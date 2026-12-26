@@ -109,7 +109,7 @@
 ### Connect with Me
 <div align="center">
   <a href="https://x.com/cudidgntng" target="_blank">
-    <img src="https://img.shields.io/badge/X-@cudidgntng-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
   <a href="https://www.instagram.com/am.diiid_?bqrl=MXJtdm83cGU3d2h1cQ==" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
