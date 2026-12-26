@@ -1,7 +1,7 @@
 <table width="100%" style="border:none;">
   <tr>
     <td width="76%" align="center" style="border:none;">
-      <img src="./assets/hero.svg?v=2" alt="cudid hero banner" width="100%" />
+      <img src="./assets/hero-warm.svg" alt="cudid hero banner" width="100%" />
     </td>
     <td width="24%" align="center" style="border:none;">
       <img src="./assets/avatar.jpg" alt="avatar" width="180" style="border-radius:16px;" />
