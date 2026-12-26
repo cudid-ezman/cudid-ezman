@@ -101,3 +101,9 @@
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
 </div>
+
+<div align="center">
+  <a href="https://open.spotify.com/user/31abvh7n3h3xjfdw5frpx6p3vbiu">
+    <img src="https://spotify-recently-played-readme.vercel.app/api?user=31abvh7n3h3xjfdw5frpx6p3vbiu&count=5&unique=true&bg_color=0d1117&fg_color=ffffff" alt="Spotify Recently Played" />
+  </a>
+</div>
