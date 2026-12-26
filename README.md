@@ -1,6 +1,13 @@
-<div align="center">
-  <img src="./assets/hero.svg" alt="cudid hero banner" width="100%" />
-</div>
+<table width="100%" style="border:none;">
+  <tr>
+    <td width="76%" align="center" style="border:none;">
+      <img src="./assets/hero.svg" alt="cudid hero banner" width="100%" />
+    </td>
+    <td width="24%" align="center" style="border:none;">
+      <img src="./assets/avatar.jpg" alt="avatar" width="180" style="border-radius:16px;" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -130,6 +137,8 @@
 
 <br/>
 
+<img src="./assets/divider.svg" width="100%" alt="divider" />
+
 <div align="center">
   <a href="https://open.spotify.com/user/31abvh7n3h3xjfdw5frpx6p3vbiu">
     <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31abvh7n3h3xjfdw5frpx6p3vbiu&profile=header&show_avatar=true" alt="Spotify Recently Played" />
@@ -137,6 +146,8 @@
 </div>
 
 <br/>
+
+<img src="./assets/divider.svg" width="100%" alt="divider" />
 
 <div align="center">
   <img src="./assets/footer.svg" alt="footer landscape" width="100%" />
