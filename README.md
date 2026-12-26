@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=80&section=header" width="100%" />
-
 <!-- Typing SVG -->
 <a href="https://github.com/cudid-ezman">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ahmad+Hadid+%F0%9F%91%8B;Aspiring+AI+%2F+ML+%26+Applied+AI+Engineer;Embedded+Systems%2C+IoT+%26+Robotics+Enthusiast;Building+Edge+AI+%26+Intelligent+Systems" alt="Typing SVG" />
@@ -21,6 +19,42 @@
 - ⚡ Building intelligent systems from **data & model training** down to **microcontrollers & hardware**
 - 🌱 Continuously shipping projects in **Edge AI, Computer Vision, Sensor Fusion, and Full-Stack ML Apps**
 - 💻 Daily environment: **WSL (Linux)**, **Python**, **C/C++**, and **Git**
+
+---
+
+### 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center"><a href="https://github.com/cudid-ezman/uas-pepol">🌊 uas-pepol</a></h4>
+      <p align="center">River water quality classification (<i>Baik, Sedang, Buruk</i>) using <b>k-NN</b>, <b>SVM (Linear/RBF)</b>, PCA, and class imbalance handling.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center"><a href="https://github.com/cudid-ezman/sistem_kos_rafasya">🏠 sistem_kos_rafasya</a></h4>
+      <p align="center">Full-stack boarding house management system featuring automated WhatsApp payment reminders and shared-room billing logic.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><b>Interesting projects ⭐</b></summary>
+  <br/>
+  <ul>
+    <li><b>Edge AI & Computer Vision</b> — <i>Coming soon...</i></li>
+    <li><b>ESP32 / IoT Sensor Monitoring</b> — <i>Coming soon...</i></li>
+    <li><b>Robotics & ROS2 Experiments</b> — <i>Coming soon...</i></li>
+  </ul>
+</details>
 
 ---
 
@@ -54,28 +88,19 @@
 
 ---
 
-### 🚀 Featured Projects
-- **[uas-pepol](https://github.com/cudid-ezman/uas-pepol)** — River water quality classification (*Baik, Sedang, Buruk*) using **k-NN**, **SVM (Linear/RBF)**, PCA, and class imbalance handling.
-- **[sistem_kos_rafasya](https://github.com/cudid-ezman/sistem_kos_rafasya)** — Full-stack boarding house management system built with **React**, **Django**, and **SQLite**, featuring automated WhatsApp payment reminders and billing logic.
-- *More **Edge AI**, **IoT**, and **Robotics** projects coming soon...*
-
----
-
 ### 📊 GitHub Analytics
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=cudid-ezman&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </div>
 
-<br/>
-
-<div align="center">
-</div>
-
 ---
 
 ### 📫 Connect with Me
 <div align="center">
+  <a href="https://x.com/cudidgntng" target="_blank">
+    <img src="https://img.shields.io/badge/X-@cudidgntng-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
   <a href="https://www.instagram.com/am.diiid_?bqrl=MXJtdm83cGU3d2h1cQ==" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
@@ -101,6 +126,8 @@
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
 </div>
+
+<br/>
 
 <div align="center">
   <a href="https://open.spotify.com/user/31abvh7n3h3xjfdw5frpx6p3vbiu">
