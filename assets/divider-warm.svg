@@ -1,0 +1,21 @@
+<svg width="900" height="28" viewBox="0 0 900 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineFadeL" x1="0" y1="0" x2="410" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5E0D8" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#D6CFC4" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="lineFadeR" x1="490" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D6CFC4" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#E5E0D8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle fading editorial lines -->
+  <line x1="0" y1="14" x2="412" y2="14" stroke="url(#lineFadeL)" stroke-width="1.2"/>
+  <line x1="488" y1="14" x2="900" y2="14" stroke="url(#lineFadeR)" stroke-width="1.2"/>
+
+  <!-- Minimalist Coffee-toned Ornament in Center -->
+  <circle cx="430" cy="14" r="2" fill="#A89F91"/>
+  <path d="M450 7 L452.2 11.8 L457 14 L452.2 16.2 L450 21 L447.8 16.2 L443 14 L447.8 11.8 Z" fill="#6F4E37"/>
+  <circle cx="470" cy="14" r="2" fill="#A89F91"/>
+</svg>
