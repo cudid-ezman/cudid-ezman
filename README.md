@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=80&section=header" width="100%" />
+
 <!-- Typing SVG -->
 <a href="https://github.com/cudid-ezman">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ahmad+Hadid+%F0%9F%91%8B;Aspiring+AI+%2F+ML+%26+Applied+AI+Engineer;Embedded+Systems%2C+IoT+%26+Robotics+Enthusiast;Building+Edge+AI+%26+Intelligent+Systems" alt="Typing SVG" />
@@ -99,5 +101,3 @@
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=80&section=header" width="100%" />
