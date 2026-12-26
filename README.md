@@ -131,19 +131,18 @@
 
 <br/>
 
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</div>
-
-<br/>
-
-<img src="./assets/divider.svg" width="100%" alt="divider" />
-
-<div align="center">
-  <a href="https://open.spotify.com/user/31abvh7n3h3xjfdw5frpx6p3vbiu">
-    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31abvh7n3h3xjfdw5frpx6p3vbiu&profile=header&show_avatar=true" alt="Spotify Recently Played" />
-  </a>
-</div>
+<table width="100%" align="center">
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img src="./assets/quote.svg" alt="Quote Buya Hamka" width="100%" />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://open.spotify.com/user/31abvh7n3h3xjfdw5frpx6p3vbiu">
+        <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31abvh7n3h3xjfdw5frpx6p3vbiu&profile=header&show_avatar=true" alt="Spotify Recently Played" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
