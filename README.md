@@ -10,8 +10,8 @@
 </table>
 
 <div align="right">
-  <img src="https://komarev.com/ghpvc/?username=cudid-ezman&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/cudid-ezman?style=flat-square&color=blue" alt="GitHub followers" />
+  <img src="https://komarev.com/ghpvc/?username=cudid-ezman&label=Profile%20views&color=6F4E37&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/cudid-ezman?style=flat-square&color=6F4E37" alt="GitHub followers" />
 </div>
 <br/>
 
