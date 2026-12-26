@@ -54,7 +54,7 @@
 
 ### 🚀 Featured Projects
 - **[uas-pepol](https://github.com/cudid-ezman/uas-pepol)** — River water quality classification (*Baik, Sedang, Buruk*) using **k-NN**, **SVM (Linear/RBF)**, PCA, and class imbalance handling.
-- **[kos_rafasya](https://github.com/cudid-ezman/kos_rafasya)** — Full-stack boarding house management system built with **React**, **Django**, and **SQLite**, featuring automated WhatsApp payment reminders and billing logic.
+- **[sistem_kos_rafasya](https://github.com/cudid-ezman/sistem_kos_rafasya)** — Full-stack boarding house management system built with **React**, **Django**, and **SQLite**, featuring automated WhatsApp payment reminders and billing logic.
 - *More **Edge AI**, **IoT**, and **Robotics** projects coming soon...*
 
 ---
@@ -62,19 +62,35 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=cudid-ezman&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cudid-ezman&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+  <img src="https://streak-stats.demolab.com/?user=cudid-ezman&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </div>
 
+<br/>
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=cudid-ezman&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=cudid-ezman&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" alt="GitHub Trophies"/>
 </div>
 
 ---
 
 ### 📫 Connect with Me
 <div align="center">
-  <a href="https://github.com/cudid-ezman">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://www.instagram.com/am.diiid_?bqrl=MXJtdm83cGU3d2h1cQ==" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.facebook.com/share/1Cfd9msWCH/" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://www.tiktok.com/@ezman.sukangedit?_r=1&_t=ZS-9CYQmRAdMm1" target="_blank">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
+  </a>
+  <a href="https://www.linkedin.com/in/ahmad-hadid-87493b453?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://discord.gg/wgNX9UJq" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+  <a href="https://youtube.com/@ezmannn?si=QB1-tPa7GorBiX6F" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
 </div>
