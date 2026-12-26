@@ -9,15 +9,17 @@
   </tr>
 </table>
 
+<div align="right">
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=cudid-ezman&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/cudid-ezman?style=flat-square&color=blue" alt="GitHub followers" />
+</div>
 <br/>
 
 <div align="center">
   <a href="https://github.com/cudid-ezman">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=6F4E37&center=true&vCenter=true&width=700&lines=Aspiring+AI+%2F+ML+%26+Applied+AI+Engineer;Embedded+Systems%2C+IoT+%26+Robotics+Enthusiast;Building+Edge+AI+%26+Intelligent+Systems" alt="Typing SVG" />
   </a>
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=cudid-ezman&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/cudid-ezman?style=flat-square&color=blue" alt="GitHub followers" />
 </div>
 
 <img src="./assets/divider-warm.svg" width="100%" alt="divider" />
