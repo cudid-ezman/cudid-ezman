@@ -99,7 +99,8 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=cudid-ezman&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=cudid-ezman&show_icons=true&include_all_commits=true&count_private=true&custom_title=Stats&bg_color=FAF8F5&title_color=1C1917&text_color=57534E&icon_color=6F4E37&border_color=E5E0D8&border_radius=12" alt="GitHub Stats" />
+  <img height="175" src="https://streak-stats.demolab.com/?user=cudid-ezman&background=FAF8F5&border=E5E0D8&stroke=E5E0D8&ring=6F4E37&fire=6F4E37&currStreakNum=1C1917&sideNums=1C1917&currStreakLabel=6F4E37&sideLabels=57534E&dates=78716C&border_radius=12" alt="GitHub Streak" />
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="divider" />
